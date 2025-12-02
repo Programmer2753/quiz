@@ -1,0 +1,245 @@
+@import url('https://fonts.google.com/specimen/Montserrat');
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Montserrat';
+}
+
+html, body {
+    height: 100%;
+}
+
+body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    background-image: url("maths.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    overflow: hidden;
+    transition: all 0.4s ease;
+    cursor: url("cursor32.png"), auto;
+}
+
+.button {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 289px;
+    height: 88px;
+    border-radius: 99px;
+    border: 3px solid hsla(0, 0%, 100%, 0.3);
+    background: hsla(0, 0%, 100%, 0.1);
+    backdrop-filter: blur(1px);
+    box-shadow:
+        inset 0 0 8px 1px hsla(0, 0%, 100%, 0.3),
+        0 8px 20px rgba(0, 0, 0, 0.25);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    text-decoration: none;
+    cursor: url("hand_cursor32.png"), auto;
+}
+
+.button span {
+    font-size: 22px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    color: #ffffff;
+    text-shadow: 0 1px 6px rgba(255, 255, 255, 0.6);
+    user-select: none;
+}
+
+.button:hover {
+    transform: translateY(-6px);
+    box-shadow:
+        inset 0 0 10px 1px hsla(0, 0%, 100%, 0.4),
+        0 12px 25px rgba(0, 0, 0, 0.35);
+}
+
+.button:active {
+    transform: scale(0.97);
+    box-shadow:
+        inset 0 0 10px 1px hsla(0, 0%, 100%, 0.5),
+        0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+
+
+
+.quiz-card {
+    position: relative;
+    display: none;
+    flex-direction: column;
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+    width: auto;
+    max-width: 90vw;
+    padding: 40px;
+    border-radius: 30px;
+    border: 3px solid hsla(0, 0%, 100%, 0.3);
+    background: hsla(0, 0%, 100%, 0.1);
+    backdrop-filter: blur(1px);
+    box-shadow:
+        inset 0 0 8px 1px hsla(0, 0%, 100%, 0.3),
+        0 8px 20px rgba(0, 0, 0, 0.25);
+}
+
+.result-card {
+    position: relative;
+    display: none;
+    flex-direction: column;
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+    width: auto;
+    max-width: 90vw;
+    padding: 40px;
+    border-radius: 30px;
+    border: 3px solid hsla(0, 0%, 100%, 0.3);
+    background: hsla(0, 0%, 100%, 0.1);
+    backdrop-filter: blur(1px);
+    box-shadow:
+        inset 0 0 8px 1px hsla(0, 0%, 100%, 0.3),
+        0 8px 20px rgba(0, 0, 0, 0.25);
+}
+
+.result-p {
+    font-size: 22px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    color: #ffffff;
+    text-align: center;
+    margin-bottom: 25px;
+    width: 100%;
+    text-shadow: 0 1px 6px rgba(255, 255, 255, 0.6);
+    user-select: none;
+}
+
+.quiz-question {
+    font-size: 22px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    color: #ffffff;
+    text-align: center;
+    margin-bottom: 25px;
+    width: 100%;
+    text-shadow: 0 1px 6px rgba(255, 255, 255, 0.6);
+    user-select: none;
+}
+
+
+.quiz-select {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    width: 100%;
+}
+
+.quiz-var {
+    padding: 15px 20px;
+    font-size: 18px;
+    font-weight: 600;
+    text-align: center;
+    letter-spacing: 0.5px;
+    color: #ffffff;
+    text-shadow: 0 1px 6px rgba(255, 255, 255, 0.6);
+    user-select: none;
+
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 238px;
+    height: 58px;
+    border-radius: 99px;
+    border: 3px solid hsla(0, 0%, 100%, 0.3);
+    background: hsla(0, 0%, 100%, 0.1);
+    backdrop-filter: blur(1px);
+    box-shadow:
+        inset 0 0 8px 1px hsla(0, 0%, 100%, 0.3),
+        0 8px 20px rgba(0, 0, 0, 0.25);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+.quiz-var:hover {
+    transform: translateY(-6px);
+    box-shadow:
+        inset 0 0 10px 1px hsla(0, 0%, 100%, 0.4),
+        0 12px 25px rgba(0, 0, 0, 0.35);
+}
+
+.quiz-var:active {
+    transform: scale(0.97);
+    box-shadow:
+        inset 0 0 10px 1px hsla(0, 0%, 100%, 0.5),
+        0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+
+
+
+.answers {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    width: 100%;
+    flex-wrap: wrap;
+}
+
+.answer {
+    padding: 15px 20px;
+    font-size: 18px;
+    font-weight: 600;
+    text-align: center;
+    letter-spacing: 0.5px;
+    color: #ffffff;
+    text-shadow: 0 1px 6px rgba(255, 255, 255, 0.6);
+    user-select: none;
+
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    min-width: 88px;
+    height: auto;
+    white-space: normal;
+    word-wrap: break-word;
+    
+    border-radius: 99px;
+    border: 3px solid hsla(0, 0%, 100%, 0.3);
+    background: hsla(0, 0%, 100%, 0.1);
+    backdrop-filter: blur(1px);
+    box-shadow:
+        inset 0 0 8px 1px hsla(0, 0%, 100%, 0.3),
+        0 8px 20px rgba(0, 0, 0, 0.25);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+    text-decoration: none;
+    cursor: url("hand_cursor32.png"), auto;
+}
+
+.answer:hover {
+    transform: translateY(-6px);
+    box-shadow:
+        inset 0 0 10px 1px hsla(0, 0%, 100%, 0.4),
+        0 12px 25px rgba(0, 0, 0, 0.35);
+}
+
+.answer:active {
+    transform: scale(0.97);
+    box-shadow:
+        inset 0 0 10px 1px hsla(0, 0%, 100%, 0.5),
+        0 4px 10px rgba(0, 0, 0, 0.3);
+}
